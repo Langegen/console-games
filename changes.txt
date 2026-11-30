@@ -1,23 +1,15 @@
-=== Обновление баз console-games: 2026-11-28 02:07:37 ===
+=== Обновление баз console-games: 2026-11-30 02:17:12 ===
 
 [PSP] Всего в базе: 944
-  + Добавлено (3):
-    + Suzumiya Haruhi no Tsuisou [FULL] [ISO] [RUS]
-    + Tanteibu: The Detective Club - Tantei to Yuurei to Kaitou to [FULL] [ISO] [RUS]
-    + God of War: Betrayal [PBP] [RUS/Multi] [Homebrew]
   ~ Обновлено (6):
     ~ [Обновлено] Grand Theft Auto: Vice City [PBP] [RUS/Multi] [Homebrew]
+    ~ God of War: Betrayal [PBP] [RUS/Multi] [Homebrew]
     ~ [Обновлено] Need for Speed: Underground 2 [ISO] [ENG] [Homebrew]
     ~ [Обновлено] Need for Speed: Underground 2 [ISO] [RUS] [Homebrew]
     ~ Sonic Mania [FULL] [ISO] [ENG/Multi] [Homebrew]
     ~ [Обновлено] Resident Evil 4: Mobile Edition [PBP] [RUS/Multi] [Homebrew]
-    ~ Counter-Strike 1.6 [PBP] [ENG] [Homebrew]
-  # Перезалит magnet (1):
-    # [Обновлено] Grand Theft Auto: Vice City [PBP] [RUS/Multi] [Homebrew]
 
 [PS1] Всего в базе: 2156
-  + Добавлено (1):
-    + Silent Hill [SLUS-00707] [FireCross] [RUS]
 
 [WIIU] Всего в базе: 51
 
@@ -45,11 +37,13 @@
 
 [SEGA_32X] Всего в базе: 5
 
-[PS2] Всего в базе: 3521
+[PS2] Всего в базе: 3524
+  + Добавлено (3):
+    + Xenosaga Episode II: Jenseits von Gut und Boese [NTSC] [RUS] [squallsama v16 Nov
+    + Xenosaga Episode I: Der Wille zur Macht [NTSC] [RUS] [squallsama v16 November 20
+    + Xenosaga Episode I: Der Wille zur Macht [NTSC] [RUS] [Eden Workshop] [Ver.1.1] [
 
 [PSVITA] Всего в базе: 574
-  + Добавлено (1):
-    + Rozen Maiden: Wechseln Sie Welt ab [NoNpDrm] [RUS/JPN]
 
 [DREAMCAST] Всего в базе: 564
   ~ Обновлено (2):
@@ -63,8 +57,8 @@
     ~ 5863 - Aliens: Infestation [RUS]
 
 === Статистика раздач (tracker.php & viewtopic.php) ===
-Всего в базе статистики: 8988 раздач
-  * Покрытие базы: 8614/8614 (100.0%)
-  * Активных сидов: 48226
-  * Всего загрузок: 22376398
+Всего в базе статистики: 8998 раздач
+  * Покрытие базы: 8617/8617 (100.0%)
+  * Активных сидов: 43980
+  * Всего загрузок: 22383816
 
