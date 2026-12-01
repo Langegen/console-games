@@ -1,6 +1,19 @@
-=== Обновление баз console-games: 2026-11-30 02:17:12 ===
+=== Обновление баз console-games: 2026-12-01 02:38:58 ===
 
-[PSP] Всего в базе: 944
+[PSP] Всего в базе: 956
+  + Добавлено (12):
+    + Rune Factory: A Fantasy Harvest Moon [FULL] [ISO] [ENG]
+    + Kenka Bancho: Badass Rumble [FULL] [ISO] [RUS]
+    + Kenka Bancho: Badass Rumble [FULL] [ISO] [ENG]
+    + Gitaroo Man Lives! [FULL] [ISO] [ENG]
+    + The Warriors [FULL] [ISO] [RUS]
+    + The Eye of Judgment: Legends [FULL] [ISO] [ENG]
+    + Imagine Champion Rider [FULL] [ISO] [RUS]
+    + One Piece: Romance Dawn [FULL] [ISO] [RUS]
+    + Anata o Yurusanai [FULL] [ISO] [ENG]
+    + Clannad [FULL] [ISO] [RUS]
+    + Suzumiya Haruhi no Tsuisou [FULL] [ISO] [JPN]
+    + Tanteibu: The Detective Club - Tantei to Yuurei to Kaitou to [FULL] [ISO] [JPN]
   ~ Обновлено (6):
     ~ [Обновлено] Grand Theft Auto: Vice City [PBP] [RUS/Multi] [Homebrew]
     ~ God of War: Betrayal [PBP] [RUS/Multi] [Homebrew]
@@ -9,7 +22,9 @@
     ~ Sonic Mania [FULL] [ISO] [ENG/Multi] [Homebrew]
     ~ [Обновлено] Resident Evil 4: Mobile Edition [PBP] [RUS/Multi] [Homebrew]
 
-[PS1] Всего в базе: 2156
+[PS1] Всего в базе: 2157
+  + Добавлено (1):
+    + Matsumoto Reiji 999: Story of Galaxy Express 999 [bRtL / SLPS-03220 / JAP / RUS]
 
 [WIIU] Всего в базе: 51
 
@@ -37,15 +52,15 @@
 
 [SEGA_32X] Всего в базе: 5
 
-[PS2] Всего в базе: 3524
-  + Добавлено (3):
-    + Xenosaga Episode II: Jenseits von Gut und Boese [NTSC] [RUS] [squallsama v16 Nov
-    + Xenosaga Episode I: Der Wille zur Macht [NTSC] [RUS] [squallsama v16 November 20
-    + Xenosaga Episode I: Der Wille zur Macht [NTSC] [RUS] [Eden Workshop] [Ver.1.1] [
+[PS2] Всего в базе: 3525
+  + Добавлено (1):
+    + Xenosaga Episode III: Also sprach Zarathustra [NTSC] [Uncensored EnglishDub] [RU
 
 [PSVITA] Всего в базе: 574
 
-[DREAMCAST] Всего в базе: 564
+[DREAMCAST] Всего в базе: 565
+  + Добавлено (1):
+    + Command and Conquer: Red Alert + Expansions [ENG] [Native] [ENG]
   ~ Обновлено (2):
     ~ [Обновлено] Vermilion Desert [RUS]
     ~ Magic - The Gathering [RUS]
@@ -57,8 +72,8 @@
     ~ 5863 - Aliens: Infestation [RUS]
 
 === Статистика раздач (tracker.php & viewtopic.php) ===
-Всего в базе статистики: 8998 раздач
-  * Покрытие базы: 8617/8617 (100.0%)
-  * Активных сидов: 43980
-  * Всего загрузок: 22383816
+Всего в базе статистики: 9005 раздач
+  * Покрытие базы: 8632/8632 (100.0%)
+  * Активных сидов: 42780
+  * Всего загрузок: 22390419
 
