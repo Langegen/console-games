@@ -1,30 +1,22 @@
-=== Обновление баз console-games: 2026-12-01 02:38:58 ===
+=== Обновление баз console-games: 2026-12-02 03:08:03 ===
 
-[PSP] Всего в базе: 956
-  + Добавлено (12):
-    + Rune Factory: A Fantasy Harvest Moon [FULL] [ISO] [ENG]
-    + Kenka Bancho: Badass Rumble [FULL] [ISO] [RUS]
-    + Kenka Bancho: Badass Rumble [FULL] [ISO] [ENG]
-    + Gitaroo Man Lives! [FULL] [ISO] [ENG]
-    + The Warriors [FULL] [ISO] [RUS]
-    + The Eye of Judgment: Legends [FULL] [ISO] [ENG]
-    + Imagine Champion Rider [FULL] [ISO] [RUS]
-    + One Piece: Romance Dawn [FULL] [ISO] [RUS]
-    + Anata o Yurusanai [FULL] [ISO] [ENG]
-    + Clannad [FULL] [ISO] [RUS]
-    + Suzumiya Haruhi no Tsuisou [FULL] [ISO] [JPN]
-    + Tanteibu: The Detective Club - Tantei to Yuurei to Kaitou to [FULL] [ISO] [JPN]
-  ~ Обновлено (6):
+[PSP] Всего в базе: 963
+  + Добавлено (7):
+    + Resistance: Retribution [FULL] [ISO] [RUS]
+    + Gran Turismo: PSP Career v1.1.1 [RePack] [ISO] [RUS]
+    + Yu-Gi-Oh! 5D's Tag Force 5 [FULL] [ISO] [ENG/Multi]
+    + Yu-Gi-Oh! 5D's Tag Force 4 [FULL] [ISO] [ENG/Multi]
+    + Naruto Shippuden: Ultimate Ninja Heroes 3 / Naruto Shippuden: Ultimate Ninja 6 [
+    + Yu-Gi-Oh! GX Tag Force 3 [FULL] [ISO] [ENG/Multi]
+    + Yu-Gi-Oh! GX Tag Force 2 [FULL] [ISO] [ENG]
+  ~ Обновлено (5):
+    ~ Rune Factory: A Fantasy Harvest Moon [FULL] [ISO] [ENG]
     ~ [Обновлено] Grand Theft Auto: Vice City [PBP] [RUS/Multi] [Homebrew]
     ~ God of War: Betrayal [PBP] [RUS/Multi] [Homebrew]
     ~ [Обновлено] Need for Speed: Underground 2 [ISO] [ENG] [Homebrew]
     ~ [Обновлено] Need for Speed: Underground 2 [ISO] [RUS] [Homebrew]
-    ~ Sonic Mania [FULL] [ISO] [ENG/Multi] [Homebrew]
-    ~ [Обновлено] Resident Evil 4: Mobile Edition [PBP] [RUS/Multi] [Homebrew]
 
 [PS1] Всего в базе: 2157
-  + Добавлено (1):
-    + Matsumoto Reiji 999: Story of Galaxy Express 999 [bRtL / SLPS-03220 / JAP / RUS]
 
 [WIIU] Всего в базе: 51
 
@@ -53,15 +45,18 @@
 [SEGA_32X] Всего в базе: 5
 
 [PS2] Всего в базе: 3525
-  + Добавлено (1):
-    + Xenosaga Episode III: Also sprach Zarathustra [NTSC] [Uncensored EnglishDub] [RU
 
-[PSVITA] Всего в базе: 574
+[PSVITA] Всего в базе: 575
+  + Добавлено (1):
+    + Zero Escape Virtue's Last Reward [NoNpDrm] [RUS/ENG]
+  ~ Обновлено (1):
+    ~ [Обновлено] Miracle Girls Festival [NoNpDrm] [ENG/JPN] [DLC]
+  # Перезалит magnet (1):
+    # [Обновлено] Miracle Girls Festival [NoNpDrm] [ENG/JPN] [DLC]
 
 [DREAMCAST] Всего в базе: 565
-  + Добавлено (1):
-    + Command and Conquer: Red Alert + Expansions [ENG] [Native] [ENG]
-  ~ Обновлено (2):
+  ~ Обновлено (3):
+    ~ Command and Conquer: Red Alert + Expansions [ENG] [Native] [ENG]
     ~ [Обновлено] Vermilion Desert [RUS]
     ~ Magic - The Gathering [RUS]
 
@@ -72,8 +67,8 @@
     ~ 5863 - Aliens: Infestation [RUS]
 
 === Статистика раздач (tracker.php & viewtopic.php) ===
-Всего в базе статистики: 9005 раздач
-  * Покрытие базы: 8632/8632 (100.0%)
-  * Активных сидов: 42780
-  * Всего загрузок: 22390419
+Всего в базе статистики: 9016 раздач
+  * Покрытие базы: 8640/8640 (100.0%)
+  * Активных сидов: 38904
+  * Всего загрузок: 22394339
 
