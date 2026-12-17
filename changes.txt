@@ -1,74 +1,93 @@
-=== Обновление баз console-games: 2026-12-02 03:08:03 ===
+=== Обновление баз console-games: 2026-12-17 01:56:42 ===
 
-[PSP] Всего в базе: 963
-  + Добавлено (7):
-    + Resistance: Retribution [FULL] [ISO] [RUS]
-    + Gran Turismo: PSP Career v1.1.1 [RePack] [ISO] [RUS]
-    + Yu-Gi-Oh! 5D's Tag Force 5 [FULL] [ISO] [ENG/Multi]
-    + Yu-Gi-Oh! 5D's Tag Force 4 [FULL] [ISO] [ENG/Multi]
-    + Naruto Shippuden: Ultimate Ninja Heroes 3 / Naruto Shippuden: Ultimate Ninja 6 [
-    + Yu-Gi-Oh! GX Tag Force 3 [FULL] [ISO] [ENG/Multi]
-    + Yu-Gi-Oh! GX Tag Force 2 [FULL] [ISO] [ENG]
+[PSP] Всего в базе: 127
+  + Добавлено (13):
+    + Sharin no Kuni, Himawari no Shoujo [FULL] [ISO] [JPN]
+    + Harvest Moon: Hero of Leaf Valley [FULL] [ISO] [ENG]
+    + The 3rd Birthday [FULL] [ISO] [RUS]
+    + MonHun Nikki: Poka Poka Ailu Mura G / Monster Hunter Diary: Poka Poka Airou Vill
+    + Ever 17: The Out of Infinity Premium Edition [FULL] [ISO] [JPN]
+    + Ever 17: The Out of Infinity Premium Edition [FULL] [ISO] [ENG]
+    + Never 7: The End of Infinity [FULL] [ISO] [JPN]
+    + Never 7: The End of Infinity [FULL] [ISO] [ENG]
+    + Pop'n Music Portable 2 [FULL] [ISO] [JPN]
+    + Pop'n Music Portable [FULL] [ISO] [JPN]
+    + Traxxpad [FULL] [ISO] [ENG]
+    + Remember 11: The Age of Infinity [FULL] [ISO] [RUS]
+    + Remember 11: The Age of Infinity [FULL] [ISO] [JPN]
   ~ Обновлено (5):
-    ~ Rune Factory: A Fantasy Harvest Moon [FULL] [ISO] [ENG]
-    ~ [Обновлено] Grand Theft Auto: Vice City [PBP] [RUS/Multi] [Homebrew]
-    ~ God of War: Betrayal [PBP] [RUS/Multi] [Homebrew]
     ~ [Обновлено] Need for Speed: Underground 2 [ISO] [ENG] [Homebrew]
     ~ [Обновлено] Need for Speed: Underground 2 [ISO] [RUS] [Homebrew]
+    ~ The Song of Saya / Saya no Uta [PBP] [RUS] [Homebrew]
+    ~ Kanon [FULL] [PBP] [RUS] [18+]
+    ~ Kanon [FULL] [PBP] [RUS]
 
-[PS1] Всего в базе: 2157
+[PS1] Всего в базе: 2163
+  ~ Обновлено (1):
+    ~ [Обновлено] Ace Combat 3: Electrosphere [2 CD] [SLPS-02020/02021] [JPN|ENG|RUS] 
+  # Перезалит magnet (1):
+    # [Обновлено] Ace Combat 3: Electrosphere [2 CD] [SLPS-02020/02021] [JPN|ENG|RUS] 
 
 [WIIU] Всего в базе: 51
 
 [WII] Всего в базе: 314
 
-[GAMECUBE] Всего в базе: 172
+[GAMECUBE] Всего в базе: 174
 
-[NES] Всего в базе: 53
+[NES] Всего в базе: 54
+  ~ Обновлено (1):
+    ~ [Обновлено] [NES SMS SNES] Феномен 2D (коллекция при помощи AI)
+  # Перезалит magnet (1):
+    # [Обновлено] [NES SMS SNES] Феномен 2D (коллекция при помощи AI)
 
-[SNES] Всего в базе: 32
+[SNES] Всего в базе: 34
+  ~ Обновлено (1):
+    ~ [Обновлено] [NES SMS SNES] Феномен 2D (коллекция при помощи AI)
+  # Перезалит magnet (1):
+    # [Обновлено] [NES SMS SNES] Феномен 2D (коллекция при помощи AI)
 
-[N64] Всего в базе: 17
+[N64] Всего в базе: 18
 
 [GBA] Всего в базе: 26
 
 [GBC] Всего в базе: 16
 
-[SEGA_MD] Всего в базе: 59
+[SEGA_MD] Всего в базе: 61
 
-[SEGA_MS] Всего в базе: 7
+[SEGA_MS] Всего в базе: 8
+  + Добавлено (1):
+    + [Обновлено] [NES SMS SNES] Феномен 2D (коллекция при помощи AI)
 
 [SEGA_GG] Всего в базе: 4
 
-[SEGA_CD] Всего в базе: 12
+[SEGA_CD] Всего в базе: 13
 
 [SEGA_32X] Всего в базе: 5
 
-[PS2] Всего в базе: 3525
-
-[PSVITA] Всего в базе: 575
+[PS2] Всего в базе: 3526
   + Добавлено (1):
-    + Zero Escape Virtue's Last Reward [NoNpDrm] [RUS/ENG]
-  ~ Обновлено (1):
-    ~ [Обновлено] Miracle Girls Festival [NoNpDrm] [ENG/JPN] [DLC]
-  # Перезалит magnet (1):
-    # [Обновлено] Miracle Girls Festival [NoNpDrm] [ENG/JPN] [DLC]
+    + The Incredibles [Full RUS] [PAL] [AU / Repack]
 
-[DREAMCAST] Всего в базе: 565
-  ~ Обновлено (3):
-    ~ Command and Conquer: Red Alert + Expansions [ENG] [Native] [ENG]
+[PSVITA] Всего в базе: 591
+
+[DREAMCAST] Всего в базе: 569
+  ~ Обновлено (6):
+    ~ SGGG - Segagaga [RUS]
+    ~ [Обновлено] DevilutionX Dreamcast Ultimate 1.4.5 (Diablo + Hellfire) [multi]
+    ~ [Обновлено] Redump - Sega Dreamcast [ENG/JPN/Multi] (2026-11-29)
+    ~ [Обновлено] Resident Evil [ENG]
+    ~ Blue Submarine No. 6 - Time and Tide [RUS]
     ~ [Обновлено] Vermilion Desert [RUS]
-    ~ Magic - The Gathering [RUS]
 
 [3DS] Всего в базе: 80
 
-[NDS] Всего в базе: 84
+[NDS] Всего в базе: 85
   ~ Обновлено (1):
-    ~ 5863 - Aliens: Infestation [RUS]
+    ~ No-Intro - Nintendo DS/DSi [ENG/JPN/Multi] (2025-04-04)
 
 === Статистика раздач (tracker.php & viewtopic.php) ===
-Всего в базе статистики: 9016 раздач
-  * Покрытие базы: 8640/8640 (100.0%)
-  * Активных сидов: 38904
-  * Всего загрузок: 22394339
+Всего в базе статистики: 9138 раздач
+  * Покрытие базы: 7838/7838 (100.0%)
+  * Активных сидов: 58219
+  * Всего загрузок: 22459388
 
