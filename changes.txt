@@ -1,32 +1,25 @@
-=== Обновление баз console-games: 2026-12-17 01:56:42 ===
+=== Обновление баз console-games: 2026-12-18 01:50:58 ===
 
-[PSP] Всего в базе: 127
-  + Добавлено (13):
-    + Sharin no Kuni, Himawari no Shoujo [FULL] [ISO] [JPN]
-    + Harvest Moon: Hero of Leaf Valley [FULL] [ISO] [ENG]
-    + The 3rd Birthday [FULL] [ISO] [RUS]
-    + MonHun Nikki: Poka Poka Ailu Mura G / Monster Hunter Diary: Poka Poka Airou Vill
-    + Ever 17: The Out of Infinity Premium Edition [FULL] [ISO] [JPN]
-    + Ever 17: The Out of Infinity Premium Edition [FULL] [ISO] [ENG]
-    + Never 7: The End of Infinity [FULL] [ISO] [JPN]
-    + Never 7: The End of Infinity [FULL] [ISO] [ENG]
-    + Pop'n Music Portable 2 [FULL] [ISO] [JPN]
-    + Pop'n Music Portable [FULL] [ISO] [JPN]
-    + Traxxpad [FULL] [ISO] [ENG]
-    + Remember 11: The Age of Infinity [FULL] [ISO] [RUS]
-    + Remember 11: The Age of Infinity [FULL] [ISO] [JPN]
-  ~ Обновлено (5):
+[PSP] Всего в базе: 1058
+  + Добавлено (8):
+    + Steins;Gate: Hiyoku Renri no Darling (My Darling's Embrace) [FULL] [ISO] [JPN]
+    + Steins;Gate: Hiyoku Renri no Darling / Steins;Gate: My Darling's Embrace [FULL] 
+    + Five Nights at Freddy’s / FNaF [PBP] [ENG] [Homebrew]
+    + Toaru Majutsu no Index [FULL] [ISO] [JPN]
+    + Zettai Zetsumei Toshi 3 (Disaster Report 3) [FULL] [CSO] [RUS] [GamingMania Stud
+    + Toaru Majutsu no Index [FULL] [ISO] [ENG]
+    + Toaru Kagaku no Chou Denjihou (Railgun) [FULL] [ISO] [JPN]
+    + Toaru Kagaku no Chou Denjihou (Railgun) [FULL] [ISO] [ENG]
+  ~ Обновлено (3):
     ~ [Обновлено] Need for Speed: Underground 2 [ISO] [ENG] [Homebrew]
     ~ [Обновлено] Need for Speed: Underground 2 [ISO] [RUS] [Homebrew]
     ~ The Song of Saya / Saya no Uta [PBP] [RUS] [Homebrew]
-    ~ Kanon [FULL] [PBP] [RUS] [18+]
-    ~ Kanon [FULL] [PBP] [RUS]
 
 [PS1] Всего в базе: 2163
   ~ Обновлено (1):
     ~ [Обновлено] Ace Combat 3: Electrosphere [2 CD] [SLPS-02020/02021] [JPN|ENG|RUS] 
   # Перезалит magnet (1):
-    # [Обновлено] Ace Combat 3: Electrosphere [2 CD] [SLPS-02020/02021] [JPN|ENG|RUS] 
+    # [Обновлено] Valkyrie Profile [SLUS-01156/01179] [RUS]
 
 [WIIU] Всего в базе: 51
 
@@ -35,16 +28,8 @@
 [GAMECUBE] Всего в базе: 174
 
 [NES] Всего в базе: 54
-  ~ Обновлено (1):
-    ~ [Обновлено] [NES SMS SNES] Феномен 2D (коллекция при помощи AI)
-  # Перезалит magnet (1):
-    # [Обновлено] [NES SMS SNES] Феномен 2D (коллекция при помощи AI)
 
 [SNES] Всего в базе: 34
-  ~ Обновлено (1):
-    ~ [Обновлено] [NES SMS SNES] Феномен 2D (коллекция при помощи AI)
-  # Перезалит magnet (1):
-    # [Обновлено] [NES SMS SNES] Феномен 2D (коллекция при помощи AI)
 
 [N64] Всего в базе: 18
 
@@ -55,8 +40,6 @@
 [SEGA_MD] Всего в базе: 61
 
 [SEGA_MS] Всего в базе: 8
-  + Добавлено (1):
-    + [Обновлено] [NES SMS SNES] Феномен 2D (коллекция при помощи AI)
 
 [SEGA_GG] Всего в базе: 4
 
@@ -65,8 +48,6 @@
 [SEGA_32X] Всего в базе: 5
 
 [PS2] Всего в базе: 3526
-  + Добавлено (1):
-    + The Incredibles [Full RUS] [PAL] [AU / Repack]
 
 [PSVITA] Всего в базе: 591
 
@@ -86,8 +67,8 @@
     ~ No-Intro - Nintendo DS/DSi [ENG/JPN/Multi] (2025-04-04)
 
 === Статистика раздач (tracker.php & viewtopic.php) ===
-Всего в базе статистики: 9138 раздач
-  * Покрытие базы: 7838/7838 (100.0%)
-  * Активных сидов: 58219
-  * Всего загрузок: 22459388
+Всего в базе статистики: 9146 раздач
+  * Покрытие базы: 8769/8769 (100.0%)
+  * Активных сидов: 53325
+  * Всего загрузок: 22466151
 
