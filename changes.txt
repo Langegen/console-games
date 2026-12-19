@@ -1,16 +1,21 @@
-=== Обновление баз console-games: 2026-12-18 01:50:58 ===
+=== Обновление баз console-games: 2026-12-19 03:03:31 ===
 
-[PSP] Всего в базе: 1058
-  + Добавлено (8):
-    + Steins;Gate: Hiyoku Renri no Darling (My Darling's Embrace) [FULL] [ISO] [JPN]
-    + Steins;Gate: Hiyoku Renri no Darling / Steins;Gate: My Darling's Embrace [FULL] 
-    + Five Nights at Freddy’s / FNaF [PBP] [ENG] [Homebrew]
-    + Toaru Majutsu no Index [FULL] [ISO] [JPN]
-    + Zettai Zetsumei Toshi 3 (Disaster Report 3) [FULL] [CSO] [RUS] [GamingMania Stud
-    + Toaru Majutsu no Index [FULL] [ISO] [ENG]
-    + Toaru Kagaku no Chou Denjihou (Railgun) [FULL] [ISO] [JPN]
-    + Toaru Kagaku no Chou Denjihou (Railgun) [FULL] [ISO] [ENG]
-  ~ Обновлено (3):
+[PSP] Всего в базе: 1070
+  + Добавлено (12):
+    + Pilot Academy [FULL] [ISO] [RUS]
+    + 12 Riven: The Psi-Climinal of Integral [FULL] [ISO] [JPN]
+    + Velocity [Minis] [ISO] [RUS]
+    + Tony Hawk's Underground 2 Remix [FULL] [ISO] [RUS]
+    + Tony Hawk's Project 8 [FULL] [ISO] [RUS]
+    + Worms: Battle Islands [FULL] [ISO] [RUS]
+    + DreamWorks Shrek the Third [FULL] [ISO] [RUS]
+    + Warhammer 40,000: Squad Command [FULL] [ISO] [RUS]
+    + Worms: Open Warfare 2 [FULL] [ISO] [RUS]
+    + Worms: Open Warfare [FULL] [ISO] [RUS]
+    + So-Ra-No-Wo-To: Otome no Gojuusou / Sound of the Sky: Quintet of Maidens [FULL] 
+    + Vitamin X: Detective B6 [FULL] [ISO] [JPN]
+  ~ Обновлено (4):
+    ~ Five Nights at Freddy’s / FNaF [PBP] [ENG] [Homebrew]
     ~ [Обновлено] Need for Speed: Underground 2 [ISO] [ENG] [Homebrew]
     ~ [Обновлено] Need for Speed: Underground 2 [ISO] [RUS] [Homebrew]
     ~ The Song of Saya / Saya no Uta [PBP] [RUS] [Homebrew]
@@ -18,12 +23,12 @@
 [PS1] Всего в базе: 2163
   ~ Обновлено (1):
     ~ [Обновлено] Ace Combat 3: Electrosphere [2 CD] [SLPS-02020/02021] [JPN|ENG|RUS] 
-  # Перезалит magnet (1):
-    # [Обновлено] Valkyrie Profile [SLUS-01156/01179] [RUS]
 
 [WIIU] Всего в базе: 51
 
-[WII] Всего в базе: 314
+[WII] Всего в базе: 315
+  + Добавлено (1):
+    + Babysitting Mama [NTSC-U / ENG] [ISO]
 
 [GAMECUBE] Всего в базе: 174
 
@@ -62,13 +67,15 @@
 
 [3DS] Всего в базе: 80
 
-[NDS] Всего в базе: 85
+[NDS] Всего в базе: 86
+  + Добавлено (1):
+    + Sims 2, The: Castaway [RUS]
   ~ Обновлено (1):
     ~ No-Intro - Nintendo DS/DSi [ENG/JPN/Multi] (2025-04-04)
 
 === Статистика раздач (tracker.php & viewtopic.php) ===
-Всего в базе статистики: 9146 раздач
-  * Покрытие базы: 8769/8769 (100.0%)
-  * Активных сидов: 53325
-  * Всего загрузок: 22466151
+Всего в базе статистики: 9160 раздач
+  * Покрытие базы: 8783/8783 (100.0%)
+  * Активных сидов: 33805
+  * Всего загрузок: 22473218
 
