@@ -1,24 +1,13 @@
-=== Обновление баз console-games: 2026-12-19 03:03:31 ===
+=== Обновление баз console-games: 2026-12-20 01:50:25 ===
 
-[PSP] Всего в базе: 1070
-  + Добавлено (12):
-    + Pilot Academy [FULL] [ISO] [RUS]
-    + 12 Riven: The Psi-Climinal of Integral [FULL] [ISO] [JPN]
-    + Velocity [Minis] [ISO] [RUS]
-    + Tony Hawk's Underground 2 Remix [FULL] [ISO] [RUS]
-    + Tony Hawk's Project 8 [FULL] [ISO] [RUS]
-    + Worms: Battle Islands [FULL] [ISO] [RUS]
-    + DreamWorks Shrek the Third [FULL] [ISO] [RUS]
-    + Warhammer 40,000: Squad Command [FULL] [ISO] [RUS]
-    + Worms: Open Warfare 2 [FULL] [ISO] [RUS]
-    + Worms: Open Warfare [FULL] [ISO] [RUS]
-    + So-Ra-No-Wo-To: Otome no Gojuusou / Sound of the Sky: Quintet of Maidens [FULL] 
-    + Vitamin X: Detective B6 [FULL] [ISO] [JPN]
-  ~ Обновлено (4):
+[PSP] Всего в базе: 1073
+  + Добавлено (3):
+    + So-Ra-No-Wo-To: Otome no Gojuusou [FULL] [ISO] [JPN]
+    + Code 18 [FULL] [ISO] [JPN]
+    + Tom Clancy’s Rainbow Six: Vegas [FULL] [ISO] [RUS]
+  ~ Обновлено (2):
     ~ Five Nights at Freddy’s / FNaF [PBP] [ENG] [Homebrew]
     ~ [Обновлено] Need for Speed: Underground 2 [ISO] [ENG] [Homebrew]
-    ~ [Обновлено] Need for Speed: Underground 2 [ISO] [RUS] [Homebrew]
-    ~ The Song of Saya / Saya no Uta [PBP] [RUS] [Homebrew]
 
 [PS1] Всего в базе: 2163
   ~ Обновлено (1):
@@ -27,8 +16,6 @@
 [WIIU] Всего в базе: 51
 
 [WII] Всего в базе: 315
-  + Добавлено (1):
-    + Babysitting Mama [NTSC-U / ENG] [ISO]
 
 [GAMECUBE] Всего в базе: 174
 
@@ -52,30 +39,37 @@
 
 [SEGA_32X] Всего в базе: 5
 
-[PS2] Всего в базе: 3526
+[PS2] Всего в базе: 3529
+  + Добавлено (3):
+    + Shadow of the Colossus [RUS|NTSC] [SoftClub]
+    + Shadow of the Colossus [RUS|PAL] [SoftClub]
+    + ICO [RUS|PAL] [cobra838]
 
 [PSVITA] Всего в базе: 591
 
 [DREAMCAST] Всего в базе: 569
   ~ Обновлено (6):
+    ~ [Обновлено] DevilutionX Dreamcast Ultimate 1.4.8 (Diablo + Hellfire) [multi]
     ~ SGGG - Segagaga [RUS]
-    ~ [Обновлено] DevilutionX Dreamcast Ultimate 1.4.5 (Diablo + Hellfire) [multi]
     ~ [Обновлено] Redump - Sega Dreamcast [ENG/JPN/Multi] (2026-11-29)
     ~ [Обновлено] Resident Evil [ENG]
     ~ Blue Submarine No. 6 - Time and Tide [RUS]
     ~ [Обновлено] Vermilion Desert [RUS]
+  # Перезалит magnet (1):
+    # [Обновлено] DevilutionX Dreamcast Ultimate 1.4.8 (Diablo + Hellfire) [multi]
 
 [3DS] Всего в базе: 80
 
-[NDS] Всего в базе: 86
-  + Добавлено (1):
-    + Sims 2, The: Castaway [RUS]
+[NDS] Всего в базе: 88
+  + Добавлено (2):
+    + 4995 - Taiko no Tatsujin DS: Dororon! Youkai Daikessen!! [JPN]
+    + 1413 - Taiko no Tatsujin DS: Touch de Dokodon! [JPN]
   ~ Обновлено (1):
     ~ No-Intro - Nintendo DS/DSi [ENG/JPN/Multi] (2025-04-04)
 
 === Статистика раздач (tracker.php & viewtopic.php) ===
-Всего в базе статистики: 9160 раздач
-  * Покрытие базы: 8783/8783 (100.0%)
-  * Активных сидов: 33805
-  * Всего загрузок: 22473218
+Всего в базе статистики: 9168 раздач
+  * Покрытие базы: 8791/8791 (100.0%)
+  * Активных сидов: 40704
+  * Всего загрузок: 22481978
 
