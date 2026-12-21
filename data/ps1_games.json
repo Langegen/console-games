@@ -1,5 +1,37 @@
 [
     {
+        "title": "[Обновлено] Colony Wars [SLES-00860/10860] [TROCART Games] [Full RUS]",
+        "size": "805.3 MB",
+        "magnet": "magnet:?xt=urn:btih:3F2965ACE6F89546FC77D216802043D626C981A2&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet",
+        "topic_id": "6955353",
+        "url": "https://rutracker.org/forum/viewtopic.php?t=6955353",
+        "year": "1997",
+        "genre": "Space combat simulator/Action/3D Space Shooter",
+        "developer": "Psygnosis Limited",
+        "publisher": "Unknown",
+        "image_format": "Unknown",
+        "interface_lang": "RUS",
+        "voice_lang": "Unknown",
+        "performance": "Unknown",
+        "multiplayer": "нет",
+        "cover": "https://i129.fastpic.org/big/2026/1220/36/dd19fc83fa884e14beaed6dcf6fdc436.jpg",
+        "screenshots": [
+            "http://i63.fastpic.org/thumb/2014/1021/37/770bb9da7d28eee0e5f662571f18bb37.jpeg",
+            "http://i63.fastpic.org/thumb/2014/1021/8f/2daa00e0813689af883064d46cd4b78f.jpeg",
+            "http://i63.fastpic.org/thumb/2014/1021/8e/e5329fb39e691f070d9b15518f50498e.jpeg",
+            "http://i63.fastpic.org/thumb/2014/1021/7d/0360497e3b3e9729949dd6a1afb7b97d.jpeg",
+            "http://i63.fastpic.org/thumb/2014/1021/fc/2d836114ed6cbf7f7bd16204a05a5dfc.jpeg",
+            "http://i63.fastpic.org/thumb/2014/1021/ed/133c38a3afc6cf1dedc5ce83daea32ed.jpeg",
+            "http://i63.fastpic.org/thumb/2014/1021/58/e3d2f32d354e6df7764cd24935094858.jpeg",
+            "http://i63.fastpic.org/thumb/2014/1021/ab/0a9175c1b965ac2839a58c1f7c3e83ab.jpeg",
+            "http://i63.fastpic.org/thumb/2014/1021/86/c36fee200264efb3dd52ea3f89b9ac86.jpeg"
+        ],
+        "description": "Еще одна качественная аркада от производителей незабвенных \"Леммингов\". Игра так сильно напоминает \"Вавилон\", что невольно задаешься вопросом, почему игра \"Babylon 5 Combat Simulator\" делается небезызвестной Сиеррой, а не псигнозисовцами?\nСюжет незатейлив: земные колонии создают некий союз, называемый \"Лигой свободных миров\", и объявляют о своей независимости от земной Империи. Естественно, начинается война. И, конечно же, храбрый новичок, роль которого и придется исполнять игроку, встает на сторону добра и демократических идеалов, и понеслось...\n\n\n\nЦитата:\n\n\nО переводе:\n\nОснова — европейское издание PAL на двух дисках, SLES-00860 и SLES-10860. Переведены меню, приборы кабины, внутриигровые сообщения, субтитры, справочник кораблей и систем, журнал миссий. Сюжетные ролики, брифинги и радиопереговоры озвучены на русском. При работе над текстом использовался ИИ, для озвучки — Fish Audio. Проверяли отдельные миссии и сцены в эмуляторе. Полностью по всем веткам кампании версию v127 не проходили.\nВ меню Лиги добавлен отдельный пролог «Битва при Беннэе» с собственным брифингом, боевым радио и монологом Ветерана. Оригинальная кампания запускается через «Новую игру».",
+        "title_id": "SLES-00860",
+        "is_romset": false,
+        "content_type": "game"
+    },
+    {
         "title": "Klonoa: Door to Phantomile [kovrolin / SLUS-00585 / USA / RUS]",
         "size": "702.1 MB",
         "magnet": "magnet:?xt=urn:btih:7C49F292EE6C37233512FE82D1E617327495A4D9&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet",
