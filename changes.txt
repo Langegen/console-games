@@ -1,21 +1,23 @@
-=== Обновление баз console-games: 2026-12-20 01:50:25 ===
+=== Обновление баз console-games: 2026-12-22 01:52:41 ===
 
-[PSP] Всего в базе: 1073
-  + Добавлено (3):
-    + So-Ra-No-Wo-To: Otome no Gojuusou [FULL] [ISO] [JPN]
-    + Code 18 [FULL] [ISO] [JPN]
-    + Tom Clancy’s Rainbow Six: Vegas [FULL] [ISO] [RUS]
-  ~ Обновлено (2):
+[PSP] Всего в базе: 1075
+  + Добавлено (2):
+    + Tom Clancy's Ghost Recon: Advanced Warfighter 2 [FULL] [ISO] [RUS]
+    + Tom Clancy's Ghost Recon: Predator [FULL] [ISO] [RUS]
+  ~ Обновлено (1):
     ~ Five Nights at Freddy’s / FNaF [PBP] [ENG] [Homebrew]
-    ~ [Обновлено] Need for Speed: Underground 2 [ISO] [ENG] [Homebrew]
 
-[PS1] Всего в базе: 2163
+[PS1] Всего в базе: 2165
+  + Добавлено (1):
+    + Vandal Hearts II [FULL RUS][AI] [xxxxJONxxxx / SLUS-00940 / USA / RUS]
   ~ Обновлено (1):
     ~ [Обновлено] Ace Combat 3: Electrosphere [2 CD] [SLPS-02020/02021] [JPN|ENG|RUS] 
 
 [WIIU] Всего в базе: 51
 
-[WII] Всего в базе: 315
+[WII] Всего в базе: 316
+  + Добавлено (1):
+    + Alone in the Dark [PAL / RUS] [PAL / RUS]
 
 [GAMECUBE] Всего в базе: 174
 
@@ -29,7 +31,9 @@
 
 [GBC] Всего в базе: 16
 
-[SEGA_MD] Всего в базе: 61
+[SEGA_MD] Всего в базе: 62
+  + Добавлено (1):
+    + Сборник отсортированных ромов Sega Mega Drive (Genesis) [SEGA MDG]
 
 [SEGA_MS] Всего в базе: 8
 
@@ -40,10 +44,6 @@
 [SEGA_32X] Всего в базе: 5
 
 [PS2] Всего в базе: 3529
-  + Добавлено (3):
-    + Shadow of the Colossus [RUS|NTSC] [SoftClub]
-    + Shadow of the Colossus [RUS|PAL] [SoftClub]
-    + ICO [RUS|PAL] [cobra838]
 
 [PSVITA] Всего в базе: 591
 
@@ -55,21 +55,19 @@
     ~ [Обновлено] Resident Evil [ENG]
     ~ Blue Submarine No. 6 - Time and Tide [RUS]
     ~ [Обновлено] Vermilion Desert [RUS]
-  # Перезалит magnet (1):
-    # [Обновлено] DevilutionX Dreamcast Ultimate 1.4.8 (Diablo + Hellfire) [multi]
 
 [3DS] Всего в базе: 80
 
-[NDS] Всего в базе: 88
-  + Добавлено (2):
-    + 4995 - Taiko no Tatsujin DS: Dororon! Youkai Daikessen!! [JPN]
-    + 1413 - Taiko no Tatsujin DS: Touch de Dokodon! [JPN]
-  ~ Обновлено (1):
+[NDS] Всего в базе: 89
+  ~ Обновлено (4):
+    ~ 2250 - Meccha! Taiko no Tatsujin DS: 7-tsu no Shima no Daibouken [JPN]
+    ~ 4995 - Taiko no Tatsujin DS: Dororon! Youkai Daikessen!! [JPN]
+    ~ 1413 - Taiko no Tatsujin DS: Touch de Dokodon! [JPN]
     ~ No-Intro - Nintendo DS/DSi [ENG/JPN/Multi] (2025-04-04)
 
 === Статистика раздач (tracker.php & viewtopic.php) ===
-Всего в базе статистики: 9168 раздач
-  * Покрытие базы: 8791/8791 (100.0%)
-  * Активных сидов: 40704
-  * Всего загрузок: 22481978
+Всего в базе статистики: 9175 раздач
+  * Покрытие базы: 8798/8798 (100.0%)
+  * Активных сидов: 57267
+  * Всего загрузок: 22498023
 
