@@ -1,23 +1,16 @@
-=== Обновление баз console-games: 2026-12-22 01:52:41 ===
+=== Обновление баз console-games: 2026-12-23 01:48:53 ===
 
 [PSP] Всего в базе: 1075
-  + Добавлено (2):
-    + Tom Clancy's Ghost Recon: Advanced Warfighter 2 [FULL] [ISO] [RUS]
-    + Tom Clancy's Ghost Recon: Predator [FULL] [ISO] [RUS]
   ~ Обновлено (1):
     ~ Five Nights at Freddy’s / FNaF [PBP] [ENG] [Homebrew]
 
 [PS1] Всего в базе: 2165
-  + Добавлено (1):
-    + Vandal Hearts II [FULL RUS][AI] [xxxxJONxxxx / SLUS-00940 / USA / RUS]
   ~ Обновлено (1):
     ~ [Обновлено] Ace Combat 3: Electrosphere [2 CD] [SLPS-02020/02021] [JPN|ENG|RUS] 
 
 [WIIU] Всего в базе: 51
 
 [WII] Всего в базе: 316
-  + Добавлено (1):
-    + Alone in the Dark [PAL / RUS] [PAL / RUS]
 
 [GAMECUBE] Всего в базе: 174
 
@@ -32,8 +25,6 @@
 [GBC] Всего в базе: 16
 
 [SEGA_MD] Всего в базе: 62
-  + Добавлено (1):
-    + Сборник отсортированных ромов Sega Mega Drive (Genesis) [SEGA MDG]
 
 [SEGA_MS] Всего в базе: 8
 
@@ -68,6 +59,6 @@
 === Статистика раздач (tracker.php & viewtopic.php) ===
 Всего в базе статистики: 9175 раздач
   * Покрытие базы: 8798/8798 (100.0%)
-  * Активных сидов: 57267
-  * Всего загрузок: 22498023
+  * Активных сидов: 58311
+  * Всего загрузок: 22505463
 
