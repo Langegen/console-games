@@ -1,6 +1,9 @@
-=== Обновление баз console-games: 2026-12-23 01:48:53 ===
+=== Обновление баз console-games: 2026-12-24 01:49:25 ===
 
-[PSP] Всего в базе: 1075
+[PSP] Всего в базе: 1077
+  + Добавлено (2):
+    + Snow Portable [FULL] [ISO] [RUS]
+    + The Simpsons Game [FULL] [ISO] [RUS]
   ~ Обновлено (1):
     ~ Five Nights at Freddy’s / FNaF [PBP] [ENG] [Homebrew]
 
@@ -10,13 +13,23 @@
 
 [WIIU] Всего в базе: 51
 
-[WII] Всего в базе: 316
+[WII] Всего в базе: 317
+  + Добавлено (1):
+    + Dead Rising: Chop Till You Drop [PAL / RUS]
 
 [GAMECUBE] Всего в базе: 174
 
 [NES] Всего в базе: 54
+  ~ Обновлено (1):
+    ~ [Обновлено] [Dendy + Sega Mega Drive + Super Nintendo] Феномен 2D (AI коллекция 
+  # Перезалит magnet (1):
+    # [Обновлено] [Dendy + Sega Mega Drive + Super Nintendo] Феномен 2D (AI коллекция 
 
 [SNES] Всего в базе: 34
+  ~ Обновлено (1):
+    ~ [Обновлено] [Dendy + Sega Mega Drive + Super Nintendo] Феномен 2D (AI коллекция 
+  # Перезалит magnet (1):
+    # [Обновлено] [Dendy + Sega Mega Drive + Super Nintendo] Феномен 2D (AI коллекция 
 
 [N64] Всего в базе: 18
 
@@ -25,6 +38,10 @@
 [GBC] Всего в базе: 16
 
 [SEGA_MD] Всего в базе: 62
+  ~ Обновлено (1):
+    ~ [Обновлено] [Dendy + Sega Mega Drive + Super Nintendo] Феномен 2D (AI коллекция 
+  # Перезалит magnet (1):
+    # [Обновлено] [Dendy + Sega Mega Drive + Super Nintendo] Феномен 2D (AI коллекция 
 
 [SEGA_MS] Всего в базе: 8
 
@@ -57,8 +74,8 @@
     ~ No-Intro - Nintendo DS/DSi [ENG/JPN/Multi] (2025-04-04)
 
 === Статистика раздач (tracker.php & viewtopic.php) ===
-Всего в базе статистики: 9175 раздач
-  * Покрытие базы: 8798/8798 (100.0%)
-  * Активных сидов: 58311
-  * Всего загрузок: 22505463
+Всего в базе статистики: 9178 раздач
+  * Покрытие базы: 8801/8801 (100.0%)
+  * Активных сидов: 59458
+  * Всего загрузок: 22512603
 
