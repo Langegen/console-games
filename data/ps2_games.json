@@ -1,5 +1,36 @@
 [
     {
+        "title": "Shadow Hearts II: Covenant [RUS|PAL] [EUR / RUS / Перевод]",
+        "size": "7.7 GB",
+        "magnet": "magnet:?xt=urn:btih:C9007C0807D6612A604C3FBC2528F760E6A3E47C&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet",
+        "topic_id": "6957193",
+        "url": "https://rutracker.org/forum/viewtopic.php?t=6957193",
+        "year": "2004",
+        "genre": "JRPG",
+        "developer": "Nautilus",
+        "publisher": "Unknown",
+        "image_format": "Перевод",
+        "interface_lang": "Русский",
+        "voice_lang": "Английский",
+        "performance": "Unknown",
+        "multiplayer": "нет",
+        "cover": "https://i1.imageban.ru/out/2026/12/24/6dc885f24a57d4430b7457209e943ad5.jpg",
+        "screenshots": [
+            "https://i3.imageban.ru/thumbs/2026.12.24/94ed38bd28f814d13be96dbca94d3a36.png",
+            "https://i7.imageban.ru/thumbs/2026.12.24/beba60f80a35725b7202966fedb29b74.png",
+            "https://i5.imageban.ru/thumbs/2026.12.24/485c7f807059057ecad2284a9cc5c503.png",
+            "https://i8.imageban.ru/thumbs/2026.12.24/ed0f2dee7d699f05c32fa8b9412fa916.png",
+            "https://i4.imageban.ru/thumbs/2026.12.24/6af6304c9aa69bb9836c980c697eec7e.png",
+            "https://i2.imageban.ru/thumbs/2026.12.24/791476d7816b8408a205aaa147f0c509.png",
+            "https://i7.imageban.ru/thumbs/2026.12.24/a842c2cf9d46e5624bbe190c8c38e2bd.png",
+            "https://i2.imageban.ru/thumbs/2026.12.24/a450725d597beeb0b30fa4d35837ab79.png"
+        ],
+        "description": "Продолжение известной ролевой игры, действие происходит через год после окончания предыдущей. Главный герой Юрий начинает новую экспедицию во времена Первой Мировой Войны. В результате заклятия, выполненного каким-то секретным культом, способность трансформироваться у Юрия заметно ослабла. Вместе со своими компаньонами он должен отыскать лекарство, чтобы снять заклятие, а заодно и уничтожить служителей культа. Добавились два обширных подземелья, улучшилось количество графики, появились новые увлекательные приключения.\nДополнительная информация:\n\nПолная текстовая и частично графическая локализация Shadow Hearts: Covenant (Sony PlayStation 2, PAL SLES-82030 / SLES-82031, v1.02) с английского языка на русский. Сделана полностью мной с помощью Google Gemini.\n\nВ будущем планирую адаптировать и добавить Director's Cut контент и сделать Undub версию.",
+        "title_id": "SLES-82030",
+        "is_romset": false,
+        "content_type": "game"
+    },
+    {
         "title": "ICO [RUS|PAL] [cobra838]",
         "size": "865.1 MB",
         "magnet": "magnet:?xt=urn:btih:A1422558DBCB2179BFEBDC2B4F3502B93436C156&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet",
