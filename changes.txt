@@ -1,27 +1,30 @@
-=== Обновление баз console-games: 2026-12-25 01:51:45 ===
+=== Обновление баз console-games: 2026-12-26 01:49:14 ===
 
-[PSP] Всего в базе: 1081
+[PSP] Всего в базе: 1085
   + Добавлено (4):
-    + Grand Theft Auto: San Andreas / GTA SA [ISO] [ENG] [Homebrew]
-    + Buckshot Roulette [PBP] [RUS/Multi] [Homebrew]
-    + Drunken Goddess Reflux / PUKEY GODDESS SHOT TRICK [PBP] [RUS/Multi] [Homebrew]
-    + Plants vs Zombies GOTY / PvZ [PBP] [ENG] [Homebrew]
-  ~ Обновлено (1):
+    + Grand Theft Auto: San Andreas / GTA SA [PBP] [RUS] [Homebrew]
+    + SOCOM: U.S. Navy SEALs Fireteam Bravo [FULL] [ISO] [RUS]
+    + SOCOM: U.S. Navy SEALs Tactical Strike [FULL] [ISO] [RUS]
+    + SOCOM: U.S. Navy SEALs Fireteam Bravo 2 [FULL] [ISO] [RUS]
+  ~ Обновлено (6):
+    ~ [Обновлено] Drunken Goddess Reflux / PUKEY GODDESS SHOT TRICK [PBP] [RUS/Multi] 
+    ~ [Обновлено] The Simpsons Game [FULL] [ISO] [RUS]
+    ~ Grand Theft Auto: San Andreas / GTA SA [ISO] [ENG] [Homebrew]
+    ~ Buckshot Roulette [PBP] [RUS/Multi] [Homebrew]
+    ~ Plants vs Zombies GOTY / PvZ [PBP] [ENG] [Homebrew]
     ~ Five Nights at Freddy’s / FNaF [PBP] [ENG] [Homebrew]
+  # Перезалит magnet (2):
+    # [Обновлено] Drunken Goddess Reflux / PUKEY GODDESS SHOT TRICK [PBP] [RUS/Multi] 
+    # [Обновлено] The Simpsons Game [FULL] [ISO] [RUS]
 
 [PS1] Всего в базе: 2166
-  + Добавлено (1):
-    + Ace Combat 3: Electrosphere [2 CD] [SLPS-02020/02021] [FullRUS] [TROCART Games]
-  ~ Обновлено (1):
+  ~ Обновлено (2):
+    ~ Ace Combat 3: Electrosphere [2 CD] [SLPS-02020/02021] [FullRUS] [TROCART Games]
     ~ [Обновлено] Ace Combat 3: Electrosphere [2 CD] [SLPS-02020/02021] [JPN|ENG|RUS] 
 
 [WIIU] Всего в базе: 51
 
 [WII] Всего в базе: 320
-  + Добавлено (3):
-    + No More Heroes [NTSC-U / RUS]
-    + Fatal Frame 4: Mask of the Lunar Eclipse [NTSC-J / RUS]
-    + Prince of Persia: The Forgotten Sands [NTSC-U / RUS]
 
 [GAMECUBE] Всего в базе: 174
 
@@ -29,7 +32,9 @@
 
 [SNES] Всего в базе: 34
 
-[N64] Всего в базе: 18
+[N64] Всего в базе: 19
+  + Добавлено (1):
+    + Donkey Kong 64
 
 [GBA] Всего в базе: 26
 
@@ -46,10 +51,11 @@
 [SEGA_32X] Всего в базе: 5
 
 [PS2] Всего в базе: 3530
-  + Добавлено (1):
-    + Shadow Hearts II: Covenant [RUS|PAL] [EUR / RUS / Перевод]
 
-[PSVITA] Всего в базе: 591
+[PSVITA] Всего в базе: 593
+  + Добавлено (2):
+    + Nurse Love Addiction [NoNpDrm] [ENG]
+    + Tonari ni Kanojo no Iru Shiawase: Winter Guest [NoNpDrm] [RUS/JPN]
 
 [DREAMCAST] Всего в базе: 569
   ~ Обновлено (6):
@@ -70,8 +76,8 @@
     ~ No-Intro - Nintendo DS/DSi [ENG/JPN/Multi] (2025-04-04)
 
 === Статистика раздач (tracker.php & viewtopic.php) ===
-Всего в базе статистики: 9187 раздач
-  * Покрытие базы: 8810/8810 (100.0%)
-  * Активных сидов: 60326
-  * Всего загрузок: 22518766
+Всего в базе статистики: 9194 раздач
+  * Покрытие базы: 8817/8817 (100.0%)
+  * Активных сидов: 63281
+  * Всего загрузок: 22524965
 
