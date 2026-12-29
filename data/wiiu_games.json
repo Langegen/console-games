@@ -1,5 +1,34 @@
 [
     {
+        "title": "Halo: Combat Evolved (OpenCE-WiiU rc1.1) [Aroma / Homebrew] [Region Free / ENG]",
+        "size": "3.22 GB",
+        "magnet": "magnet:?xt=urn:btih:95F3098CAD1D90DFB673C5A4B173F9B494D84ED3&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet",
+        "topic_id": "6958532",
+        "url": "https://rutracker.org/forum/viewtopic.php?t=6958532",
+        "year": "2026",
+        "genre": "Action / Shooter (FPS)",
+        "developer": "Bungie (автор порта на Wii U — Roastedd)",
+        "publisher": "Unknown",
+        "image_format": "Homebrew / Порт",
+        "interface_lang": "Английский",
+        "voice_lang": "английская + русская",
+        "performance": "Unknown",
+        "multiplayer": "сплит-скрин, кооператив, System Link и онлайн через сервер-браузер",
+        "cover": "https://i129.fastpic.org/big/2026/1227/8b/c0784f2f420f1a72fcc150ef5c2b138b.jpg",
+        "screenshots": [
+            "https://i129.fastpic.org/thumb/2026/1228/5e/_bcc7d5fa4e1b5db320bfc677c87aaa5e.jpeg",
+            "https://i129.fastpic.org/thumb/2026/1228/50/_9c49dffbc7c0d46f3fcfa31b85a56050.jpeg",
+            "https://i129.fastpic.org/thumb/2026/1228/9a/_588a5d5ac04db7e91a463971b31ae09a.jpeg",
+            "https://i129.fastpic.org/thumb/2026/1228/d1/_0debd1a591f8366f24ec8a14fef157d1.jpeg",
+            "https://i129.fastpic.org/thumb/2026/1228/44/_47ad76f80a9331fab1829beda6f9b144.jpeg",
+            "https://i129.fastpic.org/thumb/2026/1228/15/_4adfb6e106435ad1fb562c3af8438615.jpeg"
+        ],
+        "description": "Halo: Combat Evolved (OpenCE-WiiU rc1.1) — полноценный порт культового научно-фантастического шутера от первого лица (2001) для Nintendo Wii U, созданный разработчиком Roastedd на основе проекта декомпиляции OpenCE. Данная сборка дополнена русской озвучкой.\n\nСобытия разворачиваются в XXVI веке. Человечество ведёт ожесточённую войну на выживание против теократического союза инопланетных рас — Ковенанта. После падения планеты Предел крейсер «Столп Осени» совершает слепой прыжок в гиперпространство и выходит к загадочному искусственному миру-кольцу Ореол (Halo). В роли суперсолдата Мастера Чифа вам предстоит раскрыть тайны древнего сооружения и остановить угрозу, способную уничтожить всю жизнь в галактике.",
+        "title_id": null,
+        "is_romset": false,
+        "content_type": "game"
+    },
+    {
         "title": "Project Zero: Maiden of the Black Water [PAL / RUS]",
         "size": "14.17 GB",
         "magnet": "magnet:?xt=urn:btih:00D84E58218CA63EB34B355FC4C92A9037D8656F&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet",

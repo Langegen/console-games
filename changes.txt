@@ -1,40 +1,57 @@
-=== Обновление баз console-games: 2026-12-26 01:49:14 ===
+=== Обновление баз console-games: 2026-12-29 01:49:53 ===
 
-[PSP] Всего в базе: 1085
-  + Добавлено (4):
-    + Grand Theft Auto: San Andreas / GTA SA [PBP] [RUS] [Homebrew]
-    + SOCOM: U.S. Navy SEALs Fireteam Bravo [FULL] [ISO] [RUS]
-    + SOCOM: U.S. Navy SEALs Tactical Strike [FULL] [ISO] [RUS]
-    + SOCOM: U.S. Navy SEALs Fireteam Bravo 2 [FULL] [ISO] [RUS]
-  ~ Обновлено (6):
+[PSP] Всего в базе: 1089
+  + Добавлено (3):
+    + Armen Noir Portable [FULL] [ISO] [JPN]
+    + Armen Noir Portable [FULL] [ISO] [RUS]
+    + Bakemonogatari Portable [FULL] [ISO] [RUS]
+  ~ Обновлено (11):
+    ~ [Обновлено] Undead Knights [FULL] [ISO] [RUS]
+    ~ [Обновлено] Grand Knights History [FULL] [ISO] [RUS]
+    ~ [Обновлено] Disgaea: Afternoon of Darkness [FULL] [ISO] [RUS]
+    ~ [Обновлено] Disgaea 2: Dark Hero Days [FULL] [ISO] [RUS] [DLC]
+    ~ [Обновлено] Dante's Inferno [FULL] [ISO] [RUS]
+    ~ Grand Theft Auto: San Andreas / GTA SA [PBP] [RUS] [Homebrew]
     ~ [Обновлено] Drunken Goddess Reflux / PUKEY GODDESS SHOT TRICK [PBP] [RUS/Multi] 
-    ~ [Обновлено] The Simpsons Game [FULL] [ISO] [RUS]
     ~ Grand Theft Auto: San Andreas / GTA SA [ISO] [ENG] [Homebrew]
     ~ Buckshot Roulette [PBP] [RUS/Multi] [Homebrew]
     ~ Plants vs Zombies GOTY / PvZ [PBP] [ENG] [Homebrew]
     ~ Five Nights at Freddy’s / FNaF [PBP] [ENG] [Homebrew]
-  # Перезалит magnet (2):
-    # [Обновлено] Drunken Goddess Reflux / PUKEY GODDESS SHOT TRICK [PBP] [RUS/Multi] 
-    # [Обновлено] The Simpsons Game [FULL] [ISO] [RUS]
+  # Перезалит magnet (5):
+    # [Обновлено] Undead Knights [FULL] [ISO] [RUS]
+    # [Обновлено] Grand Knights History [FULL] [ISO] [RUS]
+    # [Обновлено] Disgaea: Afternoon of Darkness [FULL] [ISO] [RUS]
+    # [Обновлено] Disgaea 2: Dark Hero Days [FULL] [ISO] [RUS] [DLC]
+    # [Обновлено] Dante's Inferno [FULL] [ISO] [RUS]
 
 [PS1] Всего в базе: 2166
   ~ Обновлено (2):
-    ~ Ace Combat 3: Electrosphere [2 CD] [SLPS-02020/02021] [FullRUS] [TROCART Games]
     ~ [Обновлено] Ace Combat 3: Electrosphere [2 CD] [SLPS-02020/02021] [JPN|ENG|RUS] 
+    ~ [Обновлено] Ace Combat 3: Electrosphere [2 CD] [SLPS-02020/02021] [TROCART Games
+  # Перезалит magnet (1):
+    # [Обновлено] Ace Combat 3: Electrosphere [2 CD] [SLPS-02020/02021] [JPN|ENG|RUS] 
 
-[WIIU] Всего в базе: 51
+[WIIU] Всего в базе: 53
+  + Добавлено (1):
+    + Halo: Combat Evolved (OpenCE-WiiU rc1.1) [Aroma / Homebrew] [Region Free / ENG]
+  ~ Обновлено (1):
+    ~ Project Zero: Maiden of the Black Water [PAL / RUS]
 
-[WII] Всего в базе: 320
+[WII] Всего в базе: 323
+  + Добавлено (3):
+    + Resident Evil 4: Wii Edition [NTSC / RUS]
+    + No More Heroes 2: Desperate Struggle [NTSC-U / RUS]
+    + Link’s Crossbow Training [NTSC-U / RUS]
 
-[GAMECUBE] Всего в базе: 174
+[GAMECUBE] Всего в базе: 175
+  + Добавлено (1):
+    + Animal Crossing [NTSC-U / RUS]
 
 [NES] Всего в базе: 54
 
 [SNES] Всего в базе: 34
 
 [N64] Всего в базе: 19
-  + Добавлено (1):
-    + Donkey Kong 64
 
 [GBA] Всего в базе: 26
 
@@ -50,12 +67,17 @@
 
 [SEGA_32X] Всего в базе: 5
 
-[PS2] Всего в базе: 3530
+[PS2] Всего в базе: 3531
+  ~ Обновлено (1):
+    ~ [Обновлено] Shadow Hearts II: Covenant Director's Cut [RUS|NTSC] [US / RUS / Пер
+  # Перезалит magnet (1):
+    # [Обновлено] Shadow Hearts II: Covenant Director's Cut [RUS|NTSC] [US / RUS / Пер
 
-[PSVITA] Всего в базе: 593
-  + Добавлено (2):
-    + Nurse Love Addiction [NoNpDrm] [ENG]
-    + Tonari ni Kanojo no Iru Shiawase: Winter Guest [NoNpDrm] [RUS/JPN]
+[PSVITA] Всего в базе: 596
+  + Добавлено (3):
+    + Nurse Love Syndrome [NoNpDrm] [ENG]
+    + White Album 2: Shiawase no Mukougawa [NoNpDrm] [ENG/JPN]
+    + Code:Realize Wintertide Miracles [NoNpDrm] [ENG]
 
 [DREAMCAST] Всего в базе: 569
   ~ Обновлено (6):
@@ -66,7 +88,9 @@
     ~ Blue Submarine No. 6 - Time and Tide [RUS]
     ~ [Обновлено] Vermilion Desert [RUS]
 
-[3DS] Всего в базе: 80
+[3DS] Всего в базе: 81
+  + Добавлено (1):
+    + Nintendogs + Cats: Golden Retriever & New Friends [NTSC-U] [MULTI3]
 
 [NDS] Всего в базе: 89
   ~ Обновлено (4):
@@ -76,8 +100,8 @@
     ~ No-Intro - Nintendo DS/DSi [ENG/JPN/Multi] (2025-04-04)
 
 === Статистика раздач (tracker.php & viewtopic.php) ===
-Всего в базе статистики: 9194 раздач
-  * Покрытие базы: 8817/8817 (100.0%)
-  * Активных сидов: 63281
-  * Всего загрузок: 22524965
+Всего в базе статистики: 9210 раздач
+  * Покрытие базы: 8832/8832 (100.0%)
+  * Активных сидов: 52022
+  * Всего загрузок: 22545466
 
